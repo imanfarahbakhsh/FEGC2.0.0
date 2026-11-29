@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it together with the associated paper."
+title: "FEGC - Flow Energy Gradient Calculator"
+version: "2.0.0"
+license: MIT
+type: software
+authors:
+  - family-names: Farahbakhsh
+    given-names: Iman
+    affiliation: "Department of Maritime Engineering, Amirkabir University of Technology, Tehran, Iran"
+  - family-names: Ahmadizadeh Fini
+    given-names: Hamidreza
+    affiliation: "Coastal Marine Campus, Amirkabir University of Technology, Bandar Abbas, Iran"
+  - family-names: Dou
+    given-names: Hua-Shu
+    affiliation: "Mechanical Engineering Department, Zhejiang Sci-Tech University, Hangzhou, China"
+# Add after the first release:
+# doi: "10.5281/zenodo.XXXXXXX"
+# repository-code: "https://github.com/<user>/FEGC"
